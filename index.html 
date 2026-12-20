@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1d4ed8">
+    <link rel="manifest" href="/translation-hub/manifest.json">
+    <link rel="icon" type="image/png" href="/translation-hub/icon.png">
+    <link rel="apple-touch-icon" href="/translation-hub/icon.png">
     <title>رفيق المترجم | موسوعة المصطلحات والأفعال والوثائق القانونية</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -1447,6 +1451,12 @@
             updateFlashcard();
             pickQuizQuestion();
         });
+
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/translation-hub/sw.js').catch(() => {});
+            });
+        }
 
         drawTerms();
         drawVerbs();
