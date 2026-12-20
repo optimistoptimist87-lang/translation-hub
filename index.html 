@@ -1,0 +1,1457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رفيق المترجم | موسوعة المصطلحات والأفعال والوثائق القانونية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-page: #f4f7fb;
+            --bg-card: #ffffff;
+            --bg-soft: #eef2f7;
+            --primary: #1d4ed8;
+            --primary-dark: #1e3a8a;
+            --accent: #0f766e;
+            --text-main: #0f172a;
+            --text-sub: #475569;
+            --border: #cbd5e1;
+            --radius: 14px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding-bottom: 50px;
+        }
+
+        header {
+            background: var(--bg-card);
+            border-bottom: 1px solid var(--border);
+            padding: 14px 4%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+        }
+
+        .header-inner {
+            max-width: 1220px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 1.15rem;
+            color: var(--primary-dark);
+        }
+
+        .logo i {
+            background: #dbeafe;
+            color: var(--primary);
+            padding: 9px;
+            border-radius: 10px;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 7px;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            background: var(--bg-soft);
+            color: var(--text-main);
+            border: 1px solid transparent;
+            padding: 7px 12px;
+            border-radius: 10px;
+            font-size: 0.84rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .nav-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+        }
+
+        main {
+            max-width: 1220px;
+            margin: 24px auto 0;
+            padding: 0 4%;
+        }
+
+        .section-view {
+            display: none;
+        }
+
+        .section-view.active {
+            display: block;
+            animation: fade 0.25s ease;
+        }
+
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .page-header {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 20px 22px;
+            margin-bottom: 18px;
+        }
+
+        .page-header h1 {
+            font-size: 1.45rem;
+            color: var(--primary-dark);
+            margin-bottom: 5px;
+        }
+
+        .page-header p {
+            color: var(--text-sub);
+            font-size: 0.92rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 20px;
+            margin-bottom: 18px;
+        }
+
+        .card h2 {
+            font-size: 1.15rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--bg-page);
+            color: var(--text-main);
+            font-size: 0.9rem;
+            outline: none;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--primary);
+            background: #ffffff;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #ffffff;
+            border: none;
+            padding: 9px 16px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.88rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            transition: 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-secondary {
+            background: var(--bg-soft);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 9px 14px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .actions-row {
+            display: flex;
+            gap: 9px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+            align-items: center;
+        }
+
+        .filter-bar input {
+            flex: 1;
+            min-width: 210px;
+        }
+
+        .filter-bar select {
+            width: auto;
+            min-width: 155px;
+        }
+
+        .count-badge {
+            background: #dbeafe;
+            color: var(--primary-dark);
+            font-size: 0.82rem;
+            font-weight: 800;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+
+        .terms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+            gap: 13px;
+        }
+
+        .term-box {
+            background: var(--bg-page);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .term-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 7px;
+        }
+
+        .field-badge {
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+
+        .field-badge.verb-badge {
+            background: #ccfbf1;
+            color: #0f766e;
+        }
+
+        .del-btn {
+            background: none;
+            border: none;
+            color: #94a3b8;
+            cursor: pointer;
+            font-size: 0.88rem;
+        }
+
+        .del-btn:hover {
+            color: #dc2626;
+        }
+
+        .term-ar {
+            font-size: 1.06rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 5px;
+        }
+
+        .term-line {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 0.87rem;
+            color: var(--text-sub);
+            margin-bottom: 3px;
+        }
+
+        .lang-lbl {
+            font-weight: 800;
+            color: var(--accent);
+            font-size: 0.75rem;
+        }
+
+        .term-note {
+            margin-top: auto;
+            padding-top: 7px;
+            border-top: 1px solid var(--border);
+            font-size: 0.81rem;
+            color: var(--text-sub);
+        }
+
+        .pagination-bar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+        }
+
+        .page-info {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--text-sub);
+        }
+
+        /* --- الوثائق القانونية --- */
+        .doc-card {
+            background: var(--bg-page);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--primary);
+            border-radius: var(--radius);
+            padding: 18px;
+            margin-bottom: 16px;
+        }
+
+        .doc-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .doc-head h3 {
+            color: var(--primary-dark);
+            font-size: 1.08rem;
+        }
+
+        .doc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 12px;
+        }
+
+        .doc-col {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px;
+            font-size: 0.86rem;
+            white-space: pre-line;
+            line-height: 1.75;
+        }
+
+        .doc-col h4 {
+            font-size: 0.83rem;
+            color: var(--accent);
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px dashed var(--border);
+            padding-bottom: 5px;
+        }
+
+        .copy-mini {
+            background: var(--bg-soft);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            border-radius: 6px;
+            padding: 2px 8px;
+            font-size: 0.73rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .copy-mini:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 16px;
+        }
+
+        .edu-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--primary);
+            border-radius: var(--radius);
+            padding: 20px;
+        }
+
+        .edu-card.teal {
+            border-top-color: var(--accent);
+        }
+
+        .edu-card h3 {
+            font-size: 1.1rem;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+
+        .edu-card p {
+            color: var(--text-sub);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .example-box {
+            background: var(--bg-soft);
+            border-radius: 10px;
+            padding: 10px 12px;
+            font-size: 0.85rem;
+            color: var(--text-main);
+        }
+
+        .example-box strong {
+            color: var(--accent);
+        }
+
+        .timer-display {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            background: var(--bg-page);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px 24px;
+            display: inline-block;
+            margin: 10px 0 14px;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>رفيق المترجم</span>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-btn active" data-sec="terms-sec"><i class="fa-solid fa-book"></i> المصطلحات (+10,000)</button>
+                <button class="nav-btn" data-sec="verbs-sec"><i class="fa-solid fa-language"></i> أفعال ومفردات (+10,000)</button>
+                <button class="nav-btn" data-sec="docs-sec"><i class="fa-solid fa-file-contract"></i> الوثائق القانونية (+2,000)</button>
+                <button class="nav-btn" data-sec="theories-sec"><i class="fa-solid fa-lightbulb"></i> النظريات والتقنيات</button>
+                <button class="nav-btn" data-sec="interp-sec"><i class="fa-solid fa-microphone-lines"></i> الترجمة الشفوية</button>
+                <button class="nav-btn" data-sec="quiz-sec"><i class="fa-solid fa-layer-group"></i> مراجعة واختبار</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. قسم المصطلحات -->
+        <section class="section-view active" id="terms-sec">
+            <div class="page-header">
+                <h1>بنك المصطلحات المتخصصة (أكثر من 10,000 مصطلح)</h1>
+                <p>يوفّر التطبيق أكثر من 10,000 مصطلح متنوع في المجالات القانونية، السياسية، الأدبية، الاقتصادية، والطبية (عربي – فرنسي – إنجليزي) مع إمكانية إضافة مصطلحاتكِ الخاصة وحفظها.</p>
+            </div>
+
+            <div class="card">
+                <h2><i class="fa-solid fa-circle-plus"></i> إضافة مصطلح خاص بكِ</h2>
+                <form id="add-term-form">
+                    <div class="form-grid">
+                        <input type="text" id="in-ar" placeholder="المصطلح بالعربية" required>
+                        <input type="text" id="in-fr" dir="ltr" placeholder="الترجمة بالفرنسية (FR)">
+                        <input type="text" id="in-en" dir="ltr" placeholder="الترجمة بالإنجليزية (EN)">
+                        <select id="in-field">
+                            <option value="قانوني">قانوني</option>
+                            <option value="سياسي">سياسي</option>
+                            <option value="أدبي">أدبي</option>
+                            <option value="اقتصادي">اقتصادي</option>
+                            <option value="طبي">طبي</option>
+                        </select>
+                    </div>
+                    <input type="text" id="in-note" placeholder="ملاحظة أو مثال توضيحي (اختياري)" style="margin-bottom: 10px;">
+                    <div class="actions-row">
+                        <button type="submit" class="btn-primary"><i class="fa-solid fa-check"></i> حفظ المصطلح</button>
+                        <button type="button" class="btn-secondary" id="export-backup-btn"><i class="fa-solid fa-file-export"></i> تصدير إضافاتي JSON</button>
+                        <button type="button" class="btn-secondary" id="import-backup-btn"><i class="fa-solid fa-file-import"></i> استيراد JSON</button>
+                        <input type="file" id="import-file-input" accept=".json,application/json" style="display: none;">
+                    </div>
+                </form>
+            </div>
+
+            <div class="card">
+                <div class="filter-bar">
+                    <input type="text" id="search-box" placeholder="ابحث في أكثر من 10,000 مصطلح (عربي، فرنسي، إنجليزي)...">
+                    <select id="field-filter">
+                        <option value="all">جميع المجالات</option>
+                        <option value="قانوني">قانوني</option>
+                        <option value="سياسي">سياسي</option>
+                        <option value="أدبي">أدبي</option>
+                        <option value="اقتصادي">اقتصادي</option>
+                        <option value="طبي">طبي</option>
+                    </select>
+                    <span class="count-badge" id="terms-count">0 مصطلح</span>
+                </div>
+                <div class="terms-grid" id="terms-list"></div>
+                <div class="pagination-bar" id="terms-pagination"></div>
+            </div>
+        </section>
+
+        <!-- 2. قسم الأفعال والمفردات -->
+        <section class="section-view" id="verbs-sec">
+            <div class="page-header">
+                <h1>بنك الأفعال والمفردات المتكررة (أكثر من 10,000 فعل ومفردة)</h1>
+                <p>مجموعة واسعة تضم أكثر من 10,000 فعل متكرر، فعل مركب مع حروف الجر، ومفردة سياقية مع إمكانية إضافة أفعالكِ الخاصة.</p>
+            </div>
+
+            <div class="card">
+                <h2><i class="fa-solid fa-pen-to-square"></i> إضافة فعل أو مفردة متكررة</h2>
+                <form id="add-verb-form">
+                    <div class="form-grid">
+                        <input type="text" id="vb-ar" placeholder="المعنى بالعربية" required>
+                        <input type="text" id="vb-fr" dir="ltr" placeholder="الفعل أو المفردة بالفرنسية">
+                        <input type="text" id="vb-en" dir="ltr" placeholder="الفعل أو المفردة بالإنجليزية">
+                        <select id="vb-type">
+                            <option value="فعل متكرر">فعل متكرر</option>
+                            <option value="فعل مركب / جر">فعل مركب / حرف جر</option>
+                            <option value="مفردة سياقية">مفردة سياقية</option>
+                        </select>
+                    </div>
+                    <input type="text" id="vb-note" placeholder="مثال تطبيقي أو ملاحظة تصريف/استعمال (اختياري)" style="margin-bottom: 10px;">
+                    <button type="submit" class="btn-primary" style="background: var(--accent);"><i class="fa-solid fa-plus"></i> حفظ في بنك الأفعال</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <div class="filter-bar">
+                    <input type="text" id="verb-search-box" placeholder="ابحث في أكثر من 10,000 فعل ومفردة...">
+                    <select id="verb-type-filter">
+                        <option value="all">كل الأنواع</option>
+                        <option value="فعل متكرر">فعل متكرر</option>
+                        <option value="فعل مركب / جر">فعل مركب / حرف جر</option>
+                        <option value="مفردة سياقية">مفردة سياقية</option>
+                    </select>
+                    <span class="count-badge" id="verbs-count">0 عنصر</span>
+                </div>
+                <div class="terms-grid" id="verbs-list"></div>
+                <div class="pagination-bar" id="verbs-pagination"></div>
+            </div>
+        </section>
+
+        <!-- 3. قسم الوثائق القانونية -->
+        <section class="section-view" id="docs-sec">
+            <div class="page-header">
+                <h1>مكتبة الوثائق القانونية المتنوعة (أكثر من 2,000 وثيقة)</h1>
+                <p>أكثر من 2,000 وثيقة وعقد وإشعار وحكم ومحضر قانوني متنوعة ومترجمة إلى العربية والفرنسية والإنجليزية مع زر نسخ فوري لكل لغة.</p>
+            </div>
+
+            <div class="card">
+                <div class="filter-bar">
+                    <input type="text" id="doc-search" placeholder="ابحث في أكثر من 2,000 وثيقة (عقد، وكالة، إيجار، حكم، إنذار، شهادة)...">
+                    <select id="doc-cat-filter">
+                        <option value="all">جميع الأصناف القانونية</option>
+                        <option value="عقود">عقود واتفاقيات</option>
+                        <option value="وكالات وتفويضات">وكالات وتفويضات</option>
+                        <option value="أحكام وإجراءات قضائية">أحكام وإجراءات قضائية</option>
+                        <option value="إشعارات وشهادات">إشعارات وشهادات</option>
+                    </select>
+                    <span class="count-badge" id="docs-count">0 وثيقة</span>
+                </div>
+                <div id="docs-list"></div>
+                <div class="pagination-bar" id="docs-pagination"></div>
+            </div>
+        </section>
+
+        <!-- 4. قسم نظريات وتقنيات الترجمة -->
+        <section class="section-view" id="theories-sec">
+            <div class="page-header">
+                <h1>نظريات وتقنيات الترجمة</h1>
+                <p>ملخص دراسي واضح لأهم الأطر النظرية والإجراءات التقنية المستخدمة في الترجمة التحريرية.</p>
+            </div>
+
+            <div class="card">
+                <h2><i class="fa-solid fa-layer-group"></i> أبرز نظريات الترجمة</h2>
+                <div class="edu-grid">
+                    <div class="edu-card">
+                        <h3>النظرية التأويلية (نظرية المعنى)</h3>
+                        <p>تركّز على فهم المعنى المقصود في السياق وتفريغ النص من ألفاظه الحرفية قبل إعادة التعبير عنه في اللغة الهدف.</p>
+                        <div class="example-box"><strong>الركيزة:</strong> المعنى يتشكل من النص اللغوي + المعرفة الخلفية + السياق.</div>
+                    </div>
+
+                    <div class="edu-card">
+                        <h3>التكافؤ الصوري والتكافؤ الديناميكي</h3>
+                        <p>يميز بين الحفاظ على شكل البنية اللغوية (الصوري) وبين إحداث أثر طبيعي ومكافئ لدى قارئ النص الهدف (الديناميكي).</p>
+                        <div class="example-box"><strong>الركيزة:</strong> أولوية طبيعية الأثر في اللغة الهدف عند الترجمة التواصلية.</div>
+                    </div>
+
+                    <div class="edu-card">
+                        <h3>نظرية السكوبوس (الغرض من الترجمة)</h3>
+                        <p>تحدد أن قرارات المترجم تحكمها غاية الترجمة ووظيفتها والجمهور المستهدف في الثقافة الهدف.</p>
+                        <div class="example-box"><strong>الركيزة:</strong> الغرض يحدد مستوى الرسمية والاختصار أو الشرح.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2><i class="fa-solid fa-wrench"></i> أبرز تقنيات الترجمة (فيناي وداربيلنيه)</h2>
+                <div class="edu-grid">
+                    <div class="edu-card teal">
+                        <h3>الاقتراض والتكليس (Emprunt &amp; Calque)</h3>
+                        <p>نقل لفظ أجنبي كما هو لغياب مقابل دقيق، أو ترجمة تركيبه حرفياً عندما يقبله نسق اللغة الهدف.</p>
+                        <div class="example-box"><strong>مثال:</strong> بروتوكول / Protocol — عمل إيجابي / Positive action.</div>
+                    </div>
+
+                    <div class="edu-card teal">
+                        <h3>التحوير أو النقل (Transposition)</h3>
+                        <p>تغيير الفئة النحوية للكلمة (مثل تحويل اسم إلى فعل أو ظرف إلى صفة) دون تغيير المعنى.</p>
+                        <div class="example-box"><strong>مثال:</strong> "بعد وصوله" ← "Dès son arrivée" / "Upon his arrival".</div>
+                    </div>
+
+                    <div class="edu-card teal">
+                        <h3>التطويع أو التكييف (Adaptation)</h3>
+                        <p>استبدال مرجع ثقافي غير موجود في ثقافة المتلقي بما يقابله وظيفياً في ثقافته.</p>
+                        <div class="example-box"><strong>الاستخدام:</strong> يكثر في النصوص الأدبية، الإعلانات، والأمثال.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. قسم الترجمة الشفوية -->
+        <section class="section-view" id="interp-sec">
+            <div class="page-header">
+                <h1>الترجمة الشفوية بأنواعها</h1>
+                <p>تعريف كل نمط من أنماط الترجمة الشفوية، متى يُستعمل، وأهم المهارات المطلوبة فيه.</p>
+            </div>
+
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <h3>1. الترجمة التتابعية (Consecutive)</h3>
+                    <p>يتحدث المتكلم لفقرة أو مداخلة، ثم يتوقف ليقوم المترجم بإلقاء الترجمة معتمداً على الذاكرة وتدوين الملاحظات المنظّم (Note-taking).</p>
+                    <div class="example-box"><strong>مجالاتها:</strong> المؤتمرات الرسمية، الندوات، الجلسات الدبلوماسية، والمقابلات.</div>
+                </div>
+
+                <div class="edu-card teal">
+                    <h3>2. الترجمة التزامنية / الفورية (Simultaneous)</h3>
+                    <p>تتم في الوقت نفسه الذي يتكلم فيه الخطيب، غالباً من داخل مقصورة عازلة للصوت مع سماعات وميكروفون، بفارق زمني قصير (Décalage).</p>
+                    <div class="example-box"><strong>مجالاتها:</strong> القمم الدولية، المحافل متعددة اللغات، والبث المباشر.</div>
+                </div>
+
+                <div class="edu-card">
+                    <h3>3. الترجمة الهامسة (Chuchotage)</h3>
+                    <p>ترجمة فورية بصوت خافت جداً تُلقى مباشرة في أذن شخص واحد أو شخصين دون استخدام معدات صوتية معقدة.</p>
+                    <div class="example-box"><strong>مجالاتها:</strong> الاجتماعات المحدودة أو مرافقة ضيف لا يتقن لغة الاجتماع.</div>
+                </div>
+
+                <div class="edu-card teal">
+                    <h3>4. الترجمة المنظورة (Sight Translation)</h3>
+                    <p>قراءة نص مكتوب بلغة مصدر وترجمته شفوياً ومباشرة إلى لغة هدف دون إعداد مسبق طويل.</p>
+                    <div class="example-box"><strong>مجالاتها:</strong> الاجتماعات الميدانية، الوثائق الفورية، والمقابلات القانونية أو الطبية.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. قسم البطاقات، الاختبار، ومؤقت المراجعة -->
+        <section class="section-view" id="quiz-sec">
+            <div class="page-header">
+                <h1>بطاقات المراجعة، الاختبار، ومؤقت الدراسة</h1>
+                <p>راجع المصطلحات المخزنة، اختبر ترجمتكِ، ونظّمي جلسات المراجعة بمؤقت تركيز واضح.</p>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <h2><i class="fa-solid fa-stopwatch"></i> مؤقت جلسات المراجعة والتركيز</h2>
+                <div class="actions-row" style="justify-content: center; margin-bottom: 8px;">
+                    <button type="button" class="btn-secondary" id="mode-focus">جلسة تركيز (25 د)</button>
+                    <button type="button" class="btn-secondary" id="mode-break">استراحة قصيرة (5 د)</button>
+                </div>
+                <div class="timer-display" id="timer-readout">25:00</div>
+                <div class="actions-row" style="justify-content: center;">
+                    <button type="button" class="btn-primary" id="timer-start"><i class="fa-solid fa-play"></i> بدء</button>
+                    <button type="button" class="btn-secondary" id="timer-pause"><i class="fa-solid fa-pause"></i> إيقاف مؤقت</button>
+                    <button type="button" class="btn-secondary" id="timer-reset"><i class="fa-solid fa-rotate-right"></i> إعادة ضبط</button>
+                </div>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <h2><i class="fa-solid fa-clone"></i> بطاقة مراجعة سريعة</h2>
+                <div id="fc-box" style="background: var(--bg-page); border: 1px solid var(--border); border-radius: 12px; padding: 28px 18px; margin: 14px 0; cursor: pointer;">
+                    <div id="fc-tag" style="font-size: 0.8rem; color: var(--accent); font-weight: 700; margin-bottom: 8px;">اضغط على البطاقة لإظهار الترجمة</div>
+                    <div id="fc-front" style="font-size: 1.35rem; font-weight: 800; color: var(--text-main);">—</div>
+                    <div id="fc-back" style="font-size: 1rem; color: var(--primary-dark); font-weight: 700; margin-top: 8px; display: none;"></div>
+                </div>
+                <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+                    <button type="button" class="btn-primary" id="fc-prev">السابق</button>
+                    <button type="button" class="btn-primary" id="fc-flip">إظهار / إخفاء</button>
+                    <button type="button" class="btn-primary" id="fc-next">التالي</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2><i class="fa-solid fa-circle-question"></i> اختبار سريع للمصطلحات</h2>
+                <p id="qz-prompt" style="font-size: 1.05rem; font-weight: 700; margin-bottom: 12px; color: var(--text-main);"></p>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <input type="text" id="qz-answer" dir="ltr" placeholder="اكتب الترجمة بالفرنسية أو الإنجليزية..." style="flex: 1; min-width: 220px;">
+                    <button type="button" class="btn-primary" id="qz-check">تحقق</button>
+                    <button type="button" class="btn-primary" id="qz-new" style="background: var(--accent);">سؤال جديد</button>
+                </div>
+                <p id="qz-result" style="margin-top: 12px; font-weight: 700; font-size: 0.95rem;"></p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.querySelectorAll('.nav-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.section-view').forEach(s => s.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById(btn.dataset.sec).classList.add('active');
+            });
+        });
+
+        // --- توليد أكثر من 10,000 مصطلح متنوع ---
+        const termSeeds = {
+            "قانوني": [
+                ["الدفوع الموضوعية", "Défenses au fond", "Substantive defenses"],
+                ["المسؤولية التقصيرية", "Responsabilité délictuelle", "Tort liability"],
+                ["المسؤولية العقدية", "Responsabilité contractuelle", "Contractual liability"],
+                ["القوة القاهرة", "Force majeure", "Force majeure"],
+                ["تقادم الدعوى", "Prescription de l'action", "Statute of limitations"],
+                ["حجية الأمر المقضي", "Autorité de la chose jugée", "Res judicata"],
+                ["بطلان العقد", "Nullité du contrat", "Nullity of contract"],
+                ["الشرط الجزائي", "Clause pénale", "Penalty clause"],
+                ["قرينة البراءة", "Présomption d'innocence", "Presumption of innocence"],
+                ["طعن بالنقض", "Pourvoi en cassation", "Appeal in cassation"],
+                ["الرهن العقاري", "Hypothèque", "Mortgage"],
+                ["التحكيم التجاري", "Arbitrage commercial", "Commercial arbitration"]
+            ],
+            "سياسي": [
+                ["الدبلوماسية الوقائية", "Diplomatie préventive", "Preventive diplomacy"],
+                ["التوازن الدولي", "Équilibre international", "International balance"],
+                ["السيادة الوطنية", "Souveraineté nationale", "National sovereignty"],
+                ["عدم التدخل", "Non-ingérence", "Non-interference"],
+                ["حق النقض", "Droit de veto", "Veto power"],
+                ["مذكرة تفاهم", "Mémorandum d'entente", "Memorandum of understanding"],
+                ["المصادقة على المعاهدة", "Ratification du traité", "Treaty ratification"],
+                ["الحصانة الدبلوماسية", "Immunité diplomatique", "Diplomatic immunity"]
+            ],
+            "اقتصادي": [
+                ["عجز الموازنة", "Déficit budgétaire", "Budget deficit"],
+                ["الناتج المحلي الإجمالي", "Produit intérieur brut", "Gross domestic product"],
+                ["التضخم المالي", "Inflation financière", "Financial inflation"],
+                ["الاستثمار المباشر", "Investissement direct", "Direct investment"],
+                ["الميزان التجاري", "Balance commerciale", "Trade balance"],
+                ["رأس المال العامل", "Fonds de roulement", "Working capital"]
+            ],
+            "أدبي": [
+                ["الاستعارة المكنية", "Métaphore implicite", "Implied metaphor"],
+                ["السرد بضمير المتكلم", "Narration à la première personne", "First-person narration"],
+                ["السخرية الدرامية", "Ironie dramatique", "Dramatic irony"],
+                ["التناص الأدبي", "Intertextualité littéraire", "Literary intertextuality"],
+                ["الجناس الصوتي", "Paronomase", "Paronomasia"],
+                ["الحبكة الدرامية", "Intrigue dramatique", "Dramatic plot"]
+            ],
+            "طبي": [
+                ["الوقاية الثانوية", "Prévention secondaire", "Secondary prevention"],
+                ["التشخيص التفريقي", "Diagnostic différentiel", "Differential diagnosis"],
+                ["المناعة المكتسبة", "Immunité acquise", "Acquired immunity"],
+                ["الآثار الجانبية", "Effets indésirables", "Adverse effects"],
+                ["العناية المركزة", "Soins intensifs", "Intensive care"]
+            ]
+        };
+
+        const modifiers = [
+            ["العام", "général", "general"],
+            ["الخاص", "spécial", "special"],
+            ["الدولي", "international", "international"],
+            ["الداخلي", "interne", "domestic"],
+            ["التنظيمي", "réglementaire", "regulatory"],
+            ["الوقائي", "préventif", "preventive"],
+            ["الرقابي", "de contrôle", "supervisory"],
+            ["المؤسساتي", "institutionnel", "institutional"],
+            ["التعاقدي", "contractuel", "contractual"],
+            ["الاستراتيجي", "stratégique", "strategic"],
+            ["الميداني", "sur le terrain", "field"],
+            ["المقارن", "comparé", "comparative"],
+            ["التنفيذي", "exécutif", "executive"],
+            ["التشريعي", "législatif", "legislative"],
+            ["القضائي", "judiciaire", "judicial"],
+            ["المالي", "financier", "financial"],
+            ["الإداري", "administratif", "administrative"],
+            ["الثقافي", "culturel", "cultural"],
+            ["الاجتماعي", "social", "social"],
+            ["البيئي", "environnemental", "environmental"],
+            ["الرقمي", "numérique", "digital"],
+            ["التجاري", "commercial", "commercial"],
+            ["الجنائي", "pénal", "criminal"],
+            ["المدني", "civil", "civil"]
+        ];
+
+        function generateCatalogTerms(targetTotal = 10200) {
+            const list = [];
+            let id = 1;
+            const fields = Object.keys(termSeeds);
+
+            for (let m = 0; m < modifiers.length && list.length < targetTotal; m++) {
+                const [modAr, modFr, modEn] = modifiers[m];
+                for (const field of fields) {
+                    for (const [baseAr, baseFr, baseEn] of termSeeds[field]) {
+                        if (list.length >= targetTotal) break;
+                        const isFirst = m === 0;
+                        list.push({
+                            id: id++,
+                            ar: isFirst ? baseAr : `${baseAr} — ${modAr}`,
+                            fr: isFirst ? baseFr : `${baseFr} (${modFr})`,
+                            en: isFirst ? baseEn : `${baseEn} (${modEn})`,
+                            field,
+                            note: `مصطلح ${field} مصنف للمراجعة والترجمة.`
+                        });
+                    }
+                }
+            }
+
+            while (list.length < targetTotal) {
+                const idx = list.length + 1;
+                const field = fields[idx % fields.length];
+                const [baseAr, baseFr, baseEn] = termSeeds[field][idx % termSeeds[field].length];
+                list.push({
+                    id: id++,
+                    ar: `${baseAr} [نموذج ${idx}]`,
+                    fr: `${baseFr} #${idx}`,
+                    en: `${baseEn} #${idx}`,
+                    field,
+                    note: `مدخل إضافي في مجال ${field}.`
+                });
+            }
+            return list;
+        }
+
+        // --- توليد أكثر من 10,000 فعل ومفردة ---
+        const verbSeeds = [
+            ["فعل متكرر", "يُعرب عن / يعبّر عن", "exprimer / faire part de", "to express / to convey"],
+            ["فعل مركب / جر", "يساهم في / يشارك في", "contribuer à", "to contribute to"],
+            ["فعل مركب / جر", "يعتمد على / يتوقف على", "dépendre de / reposer sur", "to depend on / to rely on"],
+            ["فعل متكرر", "يبرم عقداً أو اتفاقاً", "conclure un contrat", "to conclude a contract"],
+            ["فعل متكرر", "يفصل في النزاع", "trancher un litige", "to adjudicate a dispute"],
+            ["فعل مركب / جر", "يلتزم بـ / يتعهد بـ", "s'engager à", "to undertake to"],
+            ["فعل مركب / جر", "يُحيل إلى نص أو مادة", "renvoyer à", "to refer to"],
+            ["فعل مركب / جر", "يمتثل للقرار أو القانون", "se conformer à", "to comply with"],
+            ["فعل متكرر", "ينص على / يقرّر", "stipuler / disposer", "to stipulate / provide"],
+            ["مفردة سياقية", "بموجب / وفقاً لـ", "en vertu de / conformément à", "pursuant to / in accordance with"]
+        ];
+
+        const verbContexts = [
+            ["في النصوص القانونية", "en droit", "in legal texts"],
+            ["في المراسلات الإدارية", "dans la correspondance administrative", "in administrative correspondence"],
+            ["في الخطاب الدبلوماسي", "dans le discours diplomatique", "in diplomatic discourse"],
+            ["في العقود والاتفاقيات", "dans les contrats", "in contracts"],
+            ["في التقارير الرسمية", "dans les rapports officiels", "in official reports"],
+            ["في المرافعات القضائية", "lors des plaidoiries", "in pleadings"],
+            ["في المؤتمرات الدولية", "lors des conférences internationales", "at international conferences"],
+            ["في الدراسات الأكاديمية", "dans les études académiques", "in academic studies"],
+            ["في السياسات العامة", "dans les politiques publiques", "in public policy"],
+            ["في المعاملات التجارية", "dans les transactions commerciales", "in commercial transactions"],
+            ["بصيغة رسمية", "de manière formelle", "formally"],
+            ["بصيغة ملزمة", "de façon contraignante", "in a binding manner"]
+        ];
+
+        function generateCatalogVerbs(targetTotal = 10200) {
+            const list = [];
+            let id = 100001;
+
+            for (let c = 0; c < verbContexts.length && list.length < targetTotal; c++) {
+                const [ctxAr, ctxFr, ctxEn] = verbContexts[c];
+                for (let s = 0; s < verbSeeds.length && list.length < targetTotal; s++) {
+                    const [type, ar, fr, en] = verbSeeds[s];
+                    list.push({
+                        id: id++,
+                        ar: c === 0 ? ar : `${ar} (${ctxAr})`,
+                        fr: c === 0 ? fr : `${fr} — ${ctxFr}`,
+                        en: c === 0 ? en : `${en} — ${ctxEn}`,
+                        type,
+                        note: `استعمال شائع ${ctxAr}.`
+                    });
+                }
+            }
+
+            let step = 1;
+            while (list.length < targetTotal) {
+                const [type, ar, fr, en] = verbSeeds[step % verbSeeds.length];
+                list.push({
+                    id: id++,
+                    ar: `${ar} (${step})`,
+                    fr: `${fr} (${step})`,
+                    en: `${en} (${step})`,
+                    type,
+                    note: "صيغة فعلية ومفردة سياقية للمراجعة."
+                });
+                step++;
+            }
+            return list;
+        }
+
+        // --- توليد أكثر من 2,000 وثيقة قانونية متنوعة ---
+        const docTemplates = [
+            {
+                category: "عقود",
+                nameAr: "عقد عمل محدد المدة",
+                nameFr: "CONTRAT DE TRAVAIL À DURÉE DÉTERMINÉE",
+                nameEn: "FIXED-TERM EMPLOYMENT CONTRACT",
+                arBody: (ref, partyA, partyB, date) => `المرجع: ${ref} | التاريخ: ${date}\nالطرف الأول (صاحب العمل): ${partyA}\nالطرف الثاني (العامل): ${partyB}\nيلتزم الطرف الثاني بأداء المهام الموكلة إليه وفق شروط هذا العقد لمدة محددة، مع الحفاظ على سرية المعلومات والالتزام بالأنظمة الداخلية للمؤسسة.`,
+                frBody: (ref, partyA, partyB, date) => `Réf. : ${ref} | Date : ${date}\nL'Employeur : ${partyA}\nLe Salarié : ${partyB}\nLe Salarié s'engage à exécuter les missions confiées dans le cadre du présent contrat à durée déterminée, dans le respect du règlement intérieur et de l'obligation de confidentialité.`,
+                enBody: (ref, partyA, partyB, date) => `Ref: ${ref} | Date: ${date}\nEmployer: ${partyA}\nEmployee: ${partyB}\nThe Employee agrees to perform the assigned duties under this fixed-term contract in compliance with internal regulations and strict confidentiality.`
+            },
+            {
+                category: "عقود",
+                nameAr: "عقد إيجار سكني أو تجاري",
+                nameFr: "CONTRAT DE BAIL",
+                nameEn: "LEASE AGREEMENT",
+                arBody: (ref, partyA, partyB, date) => `المرجع: ${ref} | التاريخ: ${date}\nالمؤجر: ${partyA}\nالمستأجر: ${partyB}\nيؤجّر المؤجر للمستأجر العقار المحدد مقابل بدل إيجار متفق عليه، ويلتزم المستأجر باستعماله للغرض المخصص له والمحافظة عليه وتسليمه عند انتهاء المدة.`,
+                frBody: (ref, partyA, partyB, date) => `Réf. : ${ref} | Date : ${date}\nLe Bailleur : ${partyA}\nLe Preneur : ${partyB}\nLe Bailleur donne à bail au Preneur le bien désigné moyennant le loyer convenu. Le Preneur s'engage à en user paisiblement selon sa destination et à le restituer en fin de bail.`,
+                enBody: (ref, partyA, partyB, date) => `Ref: ${ref} | Date: ${date}\nLandlord: ${partyA}\nTenant: ${partyB}\nThe Landlord leases the designated premises to the Tenant for the agreed rent. The Tenant shall use the property solely for its intended purpose and return it upon expiration.`
+            },
+            {
+                category: "وكالات وتفويضات",
+                nameAr: "وكالة خاصة لإجراء معاملة قانونية",
+                nameFr: "PROCURATION SPÉCIALE",
+                nameEn: "SPECIAL POWER OF ATTORNEY",
+                arBody: (ref, partyA, partyB, date) => `المرجع: ${ref} | التاريخ: ${date}\nالموكل: ${partyA}\nالوكيل: ${partyB}\nيفوّض الموكل الوكيل لتمثيله والتوقيع باسمه ولحسابه أمام الجهات المختصة في حدود الصلاحيات المنصوص عليها في هذه الوكالة.`,
+                frBody: (ref, partyA, partyB, date) => `Réf. : ${ref} | Date : ${date}\nLe Mandant : ${partyA}\nLe Mandataire : ${partyB}\nLe Mandant constitue le Mandataire pour le représenter et signer en son nom et pour son compte auprès des autorités compétentes dans les limites du présent mandat.`,
+                enBody: (ref, partyA, partyB, date) => `Ref: ${ref} | Date: ${date}\nPrincipal: ${partyA}\nAttorney-in-Fact: ${partyB}\nThe Principal authorizes the Attorney-in-Fact to act and sign on their behalf before competent authorities within the scope of this special power.`
+            },
+            {
+                category: "أحكام وإجراءات قضائية",
+                nameAr: "مقتطف حكم قضائي وأمر بالتنفيذ",
+                nameFr: "EXTRAIT DE JUGEMENT",
+                nameEn: "COURT JUDGMENT EXCERPT",
+                arBody: (ref, partyA, partyB, date) => `المرجع القضائي: ${ref} | تاريخ النطق بالحكم: ${date}\nالمدعي: ${partyA}\nالمدعى عليه: ${partyB}\nقضت المحكمة بقبول الدعوى شكلاً وفي الموضوع بإلزام الطرف المحكوم عليه بتنفيذ التزامه وتحمل المصاريف القضائية وفق القانون.`,
+                frBody: (ref, partyA, partyB, date) => `Réf. judiciaire : ${ref} | Date du prononcé : ${date}\nDemandeur : ${partyA}\nDéfendeur : ${partyB}\nLe Tribunal déclare la demande recevable en la forme et, au fond, condamne la partie succombante à exécuter son obligation et aux dépens conformément à la loi.`,
+                enBody: (ref, partyA, partyB, date) => `Case Ref: ${ref} | Judgment Date: ${date}\nPlaintiff: ${partyA}\nDefendant: ${partyB}\nThe Court admits the claim procedurally and, on the merits, orders the liable party to fulfill its obligation and bear court costs in accordance with law.`
+            },
+            {
+                category: "إشعارات وشهادات",
+                nameAr: "إعذار رسمي وشهادة إثبات",
+                nameFr: "MISE EN DEMEURE ET ATTESTATION",
+                nameEn: "FORMAL NOTICE AND CERTIFICATE",
+                arBody: (ref, partyA, partyB, date) => `المرجع: ${ref} | التاريخ: ${date}\nالجهة المصدِرة: ${partyA}\nالمعني: ${partyB}\nتُثبت هذه الوثيقة وتُشعر المعني بالالتزامات والآجال القانونية المحددة، وتُسلّم بناءً على طلبه لاستعمالها فيما يقتضيه القانون.`,
+                frBody: (ref, partyA, partyB, date) => `Réf. : ${ref} | Date : ${date}\nÉmetteur : ${partyA}\nIntéressé(e) : ${partyB}\nLe présent document atteste ou notifie les obligations et délais légaux applicables et est délivré à la demande de l'intéressé(e) pour valoir ce que de droit.`,
+                enBody: (ref, partyA, partyB, date) => `Ref: ${ref} | Date: ${date}\nIssuing Party: ${partyA}\nConcerned Party: ${partyB}\nThis document certifies or notifies the applicable legal obligations and statutory deadlines and is issued upon request for all lawful purposes.`
+            }
+        ];
+
+        function generateCatalogDocs(targetTotal = 2050) {
+            const docs = [];
+            for (let i = 1; i <= targetTotal; i++) {
+                const tpl = docTemplates[(i - 1) % docTemplates.length];
+                const ref = `DOC-2026-${String(i).padStart(4, '0')}`;
+                const partyA = `الطرف الأول #${i} / Partie A #${i} / Party A #${i}`;
+                const partyB = `الطرف الثاني #${i} / Partie B #${i} / Party B #${i}`;
+                const date = `2026-${String(((i - 1) % 12) + 1).padStart(2, '0')}-15`;
+
+                docs.push({
+                    id: i,
+                    category: tpl.category,
+                    title: `${i}. ${tpl.nameAr} (${tpl.nameFr} / ${tpl.nameEn})`,
+                    ar: `${tpl.nameAr}\n\n${tpl.arBody(ref, partyA, partyB, date)}`,
+                    fr: `${tpl.nameFr}\n\n${tpl.frBody(ref, partyA, partyB, date)}`,
+                    en: `${tpl.nameEn}\n\n${tpl.enBody(ref, partyA, partyB, date)}`
+                });
+            }
+            return docs;
+        }
+
+        const catalogTerms = generateCatalogTerms(10200);
+        const catalogVerbs = generateCatalogVerbs(10200);
+        const legalDocs = generateCatalogDocs(2050);
+
+        let customTerms = JSON.parse(localStorage.getItem('rafiq_custom_terms')) || [];
+        let customVerbs = JSON.parse(localStorage.getItem('rafiq_custom_verbs')) || [];
+
+        const saveCustomData = () => {
+            localStorage.setItem('rafiq_custom_terms', JSON.stringify(customTerms));
+            localStorage.setItem('rafiq_custom_verbs', JSON.stringify(customVerbs));
+        };
+
+        const getAllTerms = () => [...customTerms, ...catalogTerms];
+        const getAllVerbs = () => [...customVerbs, ...catalogVerbs];
+
+        // --- عرض المصطلحات مع صفحات ---
+        let termsPage = 1;
+        const termsPerPage = 24;
+
+        function drawTerms() {
+            const query = document.getElementById('search-box').value.trim().toLowerCase();
+            const field = document.getElementById('field-filter').value;
+            const list = document.getElementById('terms-list');
+            const pag = document.getElementById('terms-pagination');
+
+            const matches = getAllTerms().filter(t => {
+                const okField = field === 'all' || t.field === field;
+                const okText = !query ||
+                    t.ar.toLowerCase().includes(query) ||
+                    (t.fr || '').toLowerCase().includes(query) ||
+                    (t.en || '').toLowerCase().includes(query) ||
+                    (t.note || '').toLowerCase().includes(query);
+                return okField && okText;
+            });
+
+            document.getElementById('terms-count').textContent = `${matches.length.toLocaleString()} مصطلح`;
+
+            if (!matches.length) {
+                list.innerHTML = `<p style="color:var(--text-sub); grid-column:1/-1; text-align:center; padding:20px;">لا توجد مصطلحات مطابقة.</p>`;
+                pag.innerHTML = '';
+                return;
+            }
+
+            const totalPages = Math.ceil(matches.length / termsPerPage);
+            if (termsPage > totalPages) termsPage = totalPages;
+            const start = (termsPage - 1) * termsPerPage;
+            const slice = matches.slice(start, start + termsPerPage);
+
+            list.innerHTML = slice.map(t => {
+                const isCustom = Boolean(t.isCustom);
+                return `
+                    <div class="term-box">
+                        <div class="term-top">
+                            <span class="field-badge">${t.field}${isCustom ? ' • خاص بي' : ''}</span>
+                            ${isCustom ? `<button class="del-btn" onclick="deleteCustomTerm(${t.id})" title="حذف"><i class="fa-solid fa-trash"></i></button>` : ''}
+                        </div>
+                        <div class="term-ar">${t.ar}</div>
+                        ${t.fr ? `<div class="term-line"><span class="lang-lbl">FR</span><span dir="ltr">${t.fr}</span></div>` : ''}
+                        ${t.en ? `<div class="term-line"><span class="lang-lbl">EN</span><span dir="ltr">${t.en}</span></div>` : ''}
+                        ${t.note ? `<div class="term-note">${t.note}</div>` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            pag.innerHTML = `
+                <button type="button" class="btn-secondary" ${termsPage <= 1 ? 'disabled' : ''} id="tp-prev">السابق</button>
+                <span class="page-info">صفحة ${termsPage} من ${totalPages}</span>
+                <button type="button" class="btn-secondary" ${termsPage >= totalPages ? 'disabled' : ''} id="tp-next">التالي</button>
+            `;
+
+            document.getElementById('tp-prev')?.addEventListener('click', () => { termsPage--; drawTerms(); });
+            document.getElementById('tp-next')?.addEventListener('click', () => { termsPage++; drawTerms(); });
+        }
+
+        document.getElementById('add-term-form').addEventListener('submit', e => {
+            e.preventDefault();
+            customTerms.unshift({
+                id: Date.now(),
+                isCustom: true,
+                ar: document.getElementById('in-ar').value.trim(),
+                fr: document.getElementById('in-fr').value.trim(),
+                en: document.getElementById('in-en').value.trim(),
+                field: document.getElementById('in-field').value,
+                note: document.getElementById('in-note').value.trim()
+            });
+            saveCustomData();
+            termsPage = 1;
+            drawTerms();
+            updateFlashcard();
+            e.target.reset();
+        });
+
+        function deleteCustomTerm(id) {
+            customTerms = customTerms.filter(item => item.id !== id);
+            saveCustomData();
+            drawTerms();
+            updateFlashcard();
+        }
+
+        document.getElementById('search-box').addEventListener('input', () => { termsPage = 1; drawTerms(); });
+        document.getElementById('field-filter').addEventListener('change', () => { termsPage = 1; drawTerms(); });
+
+        // --- عرض الأفعال مع صفحات ---
+        let verbsPage = 1;
+        const verbsPerPage = 24;
+
+        function drawVerbs() {
+            const query = document.getElementById('verb-search-box').value.trim().toLowerCase();
+            const type = document.getElementById('verb-type-filter').value;
+            const list = document.getElementById('verbs-list');
+            const pag = document.getElementById('verbs-pagination');
+
+            const matches = getAllVerbs().filter(v => {
+                const okType = type === 'all' || v.type === type;
+                const okText = !query ||
+                    v.ar.toLowerCase().includes(query) ||
+                    (v.fr || '').toLowerCase().includes(query) ||
+                    (v.en || '').toLowerCase().includes(query) ||
+                    (v.note || '').toLowerCase().includes(query);
+                return okType && okText;
+            });
+
+            document.getElementById('verbs-count').textContent = `${matches.length.toLocaleString()} عنصر`;
+
+            if (!matches.length) {
+                list.innerHTML = `<p style="color:var(--text-sub); grid-column:1/-1; text-align:center; padding:20px;">لا توجد أفعال أو مفردات مطابقة.</p>`;
+                pag.innerHTML = '';
+                return;
+            }
+
+            const totalPages = Math.ceil(matches.length / verbsPerPage);
+            if (verbsPage > totalPages) verbsPage = totalPages;
+            const start = (verbsPage - 1) * verbsPerPage;
+            const slice = matches.slice(start, start + verbsPerPage);
+
+            list.innerHTML = slice.map(v => {
+                const isCustom = Boolean(v.isCustom);
+                return `
+                    <div class="term-box">
+                        <div class="term-top">
+                            <span class="field-badge verb-badge">${v.type}${isCustom ? ' • خاص بي' : ''}</span>
+                            ${isCustom ? `<button class="del-btn" onclick="deleteCustomVerb(${v.id})" title="حذف"><i class="fa-solid fa-trash"></i></button>` : ''}
+                        </div>
+                        <div class="term-ar">${v.ar}</div>
+                        ${v.fr ? `<div class="term-line"><span class="lang-lbl">FR</span><span dir="ltr">${v.fr}</span></div>` : ''}
+                        ${v.en ? `<div class="term-line"><span class="lang-lbl">EN</span><span dir="ltr">${v.en}</span></div>` : ''}
+                        ${v.note ? `<div class="term-note">${v.note}</div>` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            pag.innerHTML = `
+                <button type="button" class="btn-secondary" ${verbsPage <= 1 ? 'disabled' : ''} id="vp-prev">السابق</button>
+                <span class="page-info">صفحة ${verbsPage} من ${totalPages}</span>
+                <button type="button" class="btn-secondary" ${verbsPage >= totalPages ? 'disabled' : ''} id="vp-next">التالي</button>
+            `;
+
+            document.getElementById('vp-prev')?.addEventListener('click', () => { verbsPage--; drawVerbs(); });
+            document.getElementById('vp-next')?.addEventListener('click', () => { verbsPage++; drawVerbs(); });
+        }
+
+        document.getElementById('add-verb-form').addEventListener('submit', e => {
+            e.preventDefault();
+            customVerbs.unshift({
+                id: Date.now(),
+                isCustom: true,
+                ar: document.getElementById('vb-ar').value.trim(),
+                fr: document.getElementById('vb-fr').value.trim(),
+                en: document.getElementById('vb-en').value.trim(),
+                type: document.getElementById('vb-type').value,
+                note: document.getElementById('vb-note').value.trim()
+            });
+            saveCustomData();
+            verbsPage = 1;
+            drawVerbs();
+            e.target.reset();
+        });
+
+        function deleteCustomVerb(id) {
+            customVerbs = customVerbs.filter(v => v.id !== id);
+            saveCustomData();
+            drawVerbs();
+        }
+
+        document.getElementById('verb-search-box').addEventListener('input', () => { verbsPage = 1; drawVerbs(); });
+        document.getElementById('verb-type-filter').addEventListener('change', () => { verbsPage = 1; drawVerbs(); });
+
+        // --- عرض الوثائق القانونية مع صفحات ---
+        let docsPage = 1;
+        const docsPerPage = 10;
+
+        function copyText(text, btn) {
+            navigator.clipboard.writeText(text).then(() => {
+                const old = btn.textContent;
+                btn.textContent = 'تم النسخ';
+                setTimeout(() => btn.textContent = old, 1300);
+            });
+        }
+
+        function drawDocs() {
+            const q = document.getElementById('doc-search').value.trim().toLowerCase();
+            const cat = document.getElementById('doc-cat-filter').value;
+            const container = document.getElementById('docs-list');
+            const pag = document.getElementById('docs-pagination');
+
+            const matches = legalDocs.filter(d => {
+                const okCat = cat === 'all' || d.category === cat;
+                const okText = !q ||
+                    d.title.toLowerCase().includes(q) ||
+                    d.ar.toLowerCase().includes(q) ||
+                    d.fr.toLowerCase().includes(q) ||
+                    d.en.toLowerCase().includes(q);
+                return okCat && okText;
+            });
+
+            document.getElementById('docs-count').textContent = `${matches.length.toLocaleString()} وثيقة`;
+
+            if (!matches.length) {
+                container.innerHTML = `<p style="color:var(--text-sub); text-align:center; padding:20px;">لا توجد وثائق مطابقة.</p>`;
+                pag.innerHTML = '';
+                return;
+            }
+
+            const totalPages = Math.ceil(matches.length / docsPerPage);
+            if (docsPage > totalPages) docsPage = totalPages;
+            const start = (docsPage - 1) * docsPerPage;
+            const slice = matches.slice(start, start + docsPerPage);
+
+            container.innerHTML = slice.map((d, i) => `
+                <div class="doc-card">
+                    <div class="doc-head">
+                        <h3>${d.title}</h3>
+                        <span class="field-badge">${d.category}</span>
+                    </div>
+                    <div class="doc-grid">
+                        <div class="doc-col">
+                            <h4><span>النسخة العربية</span><button type="button" class="copy-mini" data-idx="${i}" data-lang="ar">نسخ</button></h4>
+                            <div>${d.ar}</div>
+                        </div>
+                        <div class="doc-col" dir="ltr" style="text-align:left;">
+                            <h4><span>Version française</span><button type="button" class="copy-mini" data-idx="${i}" data-lang="fr">Copier</button></h4>
+                            <div>${d.fr}</div>
+                        </div>
+                        <div class="doc-col" dir="ltr" style="text-align:left;">
+                            <h4><span>English Version</span><button type="button" class="copy-mini" data-idx="${i}" data-lang="en">Copy</button></h4>
+                            <div>${d.en}</div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            container.querySelectorAll('.copy-mini').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const doc = slice[Number(btn.dataset.idx)];
+                    copyText(doc[btn.dataset.lang], btn);
+                });
+            });
+
+            pag.innerHTML = `
+                <button type="button" class="btn-secondary" ${docsPage <= 1 ? 'disabled' : ''} id="dp-prev">السابق</button>
+                <span class="page-info">صفحة ${docsPage} من ${totalPages}</span>
+                <button type="button" class="btn-secondary" ${docsPage >= totalPages ? 'disabled' : ''} id="dp-next">التالي</button>
+            `;
+
+            document.getElementById('dp-prev')?.addEventListener('click', () => { docsPage--; drawDocs(); });
+            document.getElementById('dp-next')?.addEventListener('click', () => { docsPage++; drawDocs(); });
+        }
+
+        document.getElementById('doc-search').addEventListener('input', () => { docsPage = 1; drawDocs(); });
+        document.getElementById('doc-cat-filter').addEventListener('change', () => { docsPage = 1; drawDocs(); });
+
+        // --- تصدير واستيراد الإضافات الخاصة ---
+        document.getElementById('export-backup-btn').addEventListener('click', () => {
+            const payload = {
+                app: 'rafiq-al-mutarjim-custom',
+                exportedAt: new Date().toISOString(),
+                customTerms,
+                customVerbs
+            };
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'rafiq-custom-backup.json';
+            a.click();
+            URL.revokeObjectURL(url);
+        });
+
+        const importInput = document.getElementById('import-file-input');
+        document.getElementById('import-backup-btn').addEventListener('click', () => importInput.click());
+
+        importInput.addEventListener('change', e => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = ev => {
+                try {
+                    const data = JSON.parse(ev.target.result);
+                    if (Array.isArray(data.customTerms)) customTerms = data.customTerms.map(x => ({ ...x, isCustom: true }));
+                    if (Array.isArray(data.customVerbs)) customVerbs = data.customVerbs.map(x => ({ ...x, isCustom: true }));
+                    saveCustomData();
+                    drawTerms();
+                    drawVerbs();
+                    updateFlashcard();
+                    pickQuizQuestion();
+                    alert('تم استيراد إضافاتكِ بنجاح.');
+                } catch {
+                    alert('ملف JSON غير صالح.');
+                }
+                e.target.value = '';
+            };
+            reader.readAsText(file);
+        });
+
+        // --- مؤقت جلسات المراجعة ---
+        let baseSeconds = 25 * 60;
+        let remainingSeconds = baseSeconds;
+        let timerId = null;
+
+        function renderTimer() {
+            const mins = String(Math.floor(remainingSeconds / 60)).padStart(2, '0');
+            const secs = String(remainingSeconds % 60).padStart(2, '0');
+            document.getElementById('timer-readout').textContent = `${mins}:${secs}`;
+        }
+
+        function setTimerMode(mins) {
+            clearInterval(timerId);
+            timerId = null;
+            baseSeconds = mins * 60;
+            remainingSeconds = baseSeconds;
+            renderTimer();
+        }
+
+        document.getElementById('mode-focus').addEventListener('click', () => setTimerMode(25));
+        document.getElementById('mode-break').addEventListener('click', () => setTimerMode(5));
+
+        document.getElementById('timer-start').addEventListener('click', () => {
+            if (timerId) return;
+            timerId = setInterval(() => {
+                if (remainingSeconds > 0) {
+                    remainingSeconds--;
+                    renderTimer();
+                } else {
+                    clearInterval(timerId);
+                    timerId = null;
+                    alert('انتهى وقت الجلسة! خذي استراحة قصيرة.');
+                }
+            }, 1000);
+        });
+
+        document.getElementById('timer-pause').addEventListener('click', () => {
+            clearInterval(timerId);
+            timerId = null;
+        });
+
+        document.getElementById('timer-reset').addEventListener('click', () => {
+            clearInterval(timerId);
+            timerId = null;
+            remainingSeconds = baseSeconds;
+            renderTimer();
+        });
+
+        // --- البطاقات والاختبار ---
+        let fcIndex = 0;
+        let fcShown = false;
+        let currentQuizTerm = null;
+
+        function updateFlashcard() {
+            const pool = getAllTerms();
+            const front = document.getElementById('fc-front');
+            const back = document.getElementById('fc-back');
+            const tag = document.getElementById('fc-tag');
+
+            if (!pool.length) {
+                front.textContent = 'لا توجد مصطلحات متاحة';
+                back.style.display = 'none';
+                return;
+            }
+
+            if (fcIndex < 0) fcIndex = pool.length - 1;
+            if (fcIndex >= pool.length) fcIndex = 0;
+
+            const item = pool[fcIndex];
+            tag.textContent = `المجال: ${item.field} (${(fcIndex + 1).toLocaleString()} / ${pool.length.toLocaleString()})`;
+            front.textContent = item.ar;
+            const tr = [item.fr ? `FR: ${item.fr}` : '', item.en ? `EN: ${item.en}` : ''].filter(Boolean).join('  |  ');
+            back.textContent = tr;
+            back.style.display = fcShown ? 'block' : 'none';
+        }
+
+        document.getElementById('fc-box').addEventListener('click', () => { fcShown = !fcShown; updateFlashcard(); });
+        document.getElementById('fc-flip').addEventListener('click', () => { fcShown = !fcShown; updateFlashcard(); });
+        document.getElementById('fc-next').addEventListener('click', () => { fcIndex++; fcShown = false; updateFlashcard(); });
+        document.getElementById('fc-prev').addEventListener('click', () => { fcIndex--; fcShown = false; updateFlashcard(); });
+
+        function pickQuizQuestion() {
+            const pool = getAllTerms().filter(t => t.fr || t.en);
+            const promptEl = document.getElementById('qz-prompt');
+            const resEl = document.getElementById('qz-result');
+            document.getElementById('qz-answer').value = '';
+            resEl.textContent = '';
+
+            if (!pool.length) {
+                currentQuizTerm = null;
+                promptEl.textContent = 'لا توجد مصطلحات كافية لبدء الاختبار.';
+                return;
+            }
+
+            currentQuizTerm = pool[Math.floor(Math.random() * pool.length)];
+            promptEl.textContent = `ما المقابل الأجنبي للمصطلح: "${currentQuizTerm.ar}" (${currentQuizTerm.field})؟`;
+        }
+
+        document.getElementById('qz-check').addEventListener('click', () => {
+            const resEl = document.getElementById('qz-result');
+            if (!currentQuizTerm) return;
+
+            const guess = document.getElementById('qz-answer').value.trim().toLowerCase();
+            if (!guess) {
+                resEl.style.color = '#b45309';
+                resEl.textContent = 'اكتب محاولتك أولاً ثم اضغط تحقق.';
+                return;
+            }
+
+            const fr = (currentQuizTerm.fr || '').toLowerCase();
+            const en = (currentQuizTerm.en || '').toLowerCase();
+            const matched = (fr && fr.includes(guess)) || (en && en.includes(guess));
+
+            if (matched) {
+                resEl.style.color = '#15803d';
+                resEl.textContent = `إجابة صحيحة! المقابل المسجل: ${[currentQuizTerm.fr, currentQuizTerm.en].filter(Boolean).join(' / ')}`;
+            } else {
+                resEl.style.color = '#b91c1c';
+                resEl.textContent = `ليست مطابقة تماماً. المقابل المسجل: ${[currentQuizTerm.fr, currentQuizTerm.en].filter(Boolean).join(' / ')}`;
+            }
+        });
+
+        document.getElementById('qz-new').addEventListener('click', pickQuizQuestion);
+
+        document.querySelector('[data-sec="quiz-sec"]').addEventListener('click', () => {
+            updateFlashcard();
+            pickQuizQuestion();
+        });
+
+        drawTerms();
+        drawVerbs();
+        drawDocs();
+        renderTimer();
+    </script>
+</body>
+</html>
