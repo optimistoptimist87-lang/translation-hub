@@ -1463,15 +1463,5 @@
         drawDocs();
         renderTimer();
     </script>
-    <script>
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('/translation-hub/sw.js')
-            .then(() => console.log('SW registered'))
-            .catch(err => console.error('SW error:', err));
-        });
-      }
-    </script>
-
 </body>
 </html>
